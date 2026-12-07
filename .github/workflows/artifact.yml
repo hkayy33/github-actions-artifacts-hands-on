@@ -30,4 +30,4 @@ jobs:
         name: hello-artifact
 
     - name: Display file
-      run: echo "cat hello.txt"
+      run: cat hello.txt
